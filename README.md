@@ -1,4 +1,4 @@
-# Asistente RAG local (Python + Ollama)
+
 
 ## 1. Instalación
 ```bash
