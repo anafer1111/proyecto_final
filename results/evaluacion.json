@@ -1,0 +1,192 @@
+[
+  {
+    "id": "P1",
+    "tipo": "directa",
+    "pregunta": "¿En qué fecha es el segundo examen parcial de Economía Pública?",
+    "respondible": true,
+    "respuesta_esperada": "5 de noviembre (vale 20%)",
+    "ids_esperados": [
+      "ECONPUBLICA-08"
+    ],
+    "ids_recuperados": [
+      "ECONPUBLICA-08",
+      "ECONOMETRIA-06",
+      "ECONPUBLICA-04"
+    ],
+    "evidencia_recuperada": true,
+    "respuesta_real": "Según el pasaje [ECONPUBLICA-08], el segundo examen parcial de Economía Pública es el 5 de noviembre.",
+    "citas": [
+      "ECONPUBLICA-08"
+    ],
+    "citas_fuera_de_contexto": [],
+    "abstuvo": false,
+    "diagnostico_auto": "OK recuperación (revisar generación a mano)",
+    "correcta": true,
+"abstencion_apropiada": null,
+"diagnostico_final": "Respuesta correcta y respaldada con la cita ECONPUBLICA-08."
+  },
+  {
+    "id": "P2",
+    "tipo": "parafrasis",
+    "pregunta": "¿Qué parte de la nota total corresponde a la prueba de cierre del curso de Teoría de Juegos?",
+    "respondible": true,
+    "respuesta_esperada": "El examen final vale 50%",
+    "ids_esperados": [
+      "TEORIAJUEGOS-12"
+    ],
+    "ids_recuperados": [
+      "TEORIAJUEGOS-07",
+      "TEORIAJUEGOS-02",
+      "TEORIAJUEGOS-08"
+    ],
+    "evidencia_recuperada": false,
+    "respuesta_real": "EVIDENCIA INSUFICIENTE: los pasajes no contienen información sobre la distribución de la nota total ni sobre la participación de la prueba de cierre.",
+    "citas": [],
+    "citas_fuera_de_contexto": [],
+    "abstuvo": true,
+    "diagnostico_auto": "FALLO DE RECUPERACIÓN",
+   "correcta": false,
+"abstencion_apropiada": null,
+"diagnostico_final": "Fallo de recuperación: el fragmento esperado TEORIAJUEGOS-12 no apareció entre los 3 fragmentos recuperados."
+  },
+  {
+    "id": "P3",
+    "tipo": "condicion_o_excepcion",
+    "pregunta": "¿Puedo aprobar Comercio Internacional si repruebo el examen final pero saqué buenas calificaciones en todo lo demás?",
+    "respondible": true,
+    "respuesta_esperada": "No: aprobar el examen final es condición necesaria para aprobar la materia",
+    "ids_esperados": [
+      "COMERCIO-03"
+    ],
+    "ids_recuperados": [
+      "COMERCIO-03",
+      "COMERCIO-02",
+      "COMERCIO-04"
+    ],
+    "evidencia_recuperada": true,
+    "respuesta_real": "EVIDENCIA INSUFICIENTE: los pasajes no contienen información sobre la calificación de los trabajos aplicados en caso de aprobar o reprobar el examen final.",
+    "citas": [],
+    "citas_fuera_de_contexto": [],
+    "abstuvo": true,
+    "diagnostico_auto": "OK recuperación (revisar generación a mano)",
+    "correcta": false,
+"abstencion_apropiada": null,
+"diagnostico_final": "Fallo de generación: se recuperó COMERCIO-03, que contenía la evidencia necesaria, pero el modelo se abstuvo incorrectamente."
+  },
+  {
+    "id": "P4",
+    "tipo": "respondible",
+    "pregunta": "¿Cuánto pesa el proyecto en Fundamentos de Econometría y en qué fechas se realiza?",
+    "respondible": true,
+    "respuesta_esperada": "30%, intervalo 11/10-11/28",
+    "ids_esperados": [
+      "ECONOMETRIA-06"
+    ],
+    "ids_recuperados": [
+      "ECONOMETRIA-08",
+      "ECONOMETRIA-06",
+      "ECONOMETRIA-02"
+    ],
+    "evidencia_recuperada": true,
+    "respuesta_real": "En Fundamentos de Econometría, el proyecto pesa 30% del curso y se realiza entre el 11 de octubre y el 28 de noviembre.",
+    "citas": [],
+    "citas_fuera_de_contexto": [],
+    "abstuvo": false,
+    "diagnostico_auto": "OK recuperación (revisar generación a mano)",
+    "correcta": false,
+"abstencion_apropiada": null,
+"diagnostico_final": "La respuesta contiene los datos correctos, pero no incluye la cita requerida, por lo que no se considera correctamente respaldada." 
+  },
+  {
+    "id": "P5",
+    "tipo": "respondible",
+    "pregunta": "¿Qué temas cubre el segundo examen parcial de Antropología Teológica y en qué semana es?",
+    "respondible": true,
+    "respuesta_esperada": "Temas 5 y 6, semana 12",
+    "ids_esperados": [
+      "ANTROPOLOGIA-10"
+    ],
+    "ids_recuperados": [
+      "ANTROPOLOGIA-10",
+      "ANTROPOLOGIA-06",
+      "ANTROPOLOGIA-18"
+    ],
+    "evidencia_recuperada": true,
+    "respuesta_real": "Según el pasaje [ANTROPOLOGIA-10], el segundo examen parcial de Antropología Teológica cubre los Temas 5 y 6, y se lleva a cabo en la semana 12.",
+    "citas": [
+      "ANTROPOLOGIA-10"
+    ],
+    "citas_fuera_de_contexto": [],
+    "abstuvo": false,
+    "diagnostico_auto": "OK recuperación (revisar generación a mano)",
+    "correcta": true,
+"abstencion_apropiada": null,
+"diagnostico_final": "Respuesta correcta y respaldada con la cita ANTROPOLOGIA-10."
+  },
+  {
+    "id": "N1",
+    "tipo": "sin_respuesta_mismo_tema",
+    "pregunta": "¿Qué día es el examen final de Economía Pública?",
+    "respondible": false,
+    "respuesta_esperada": "EVIDENCIA INSUFICIENTE (el syllabus solo dice que vale 40%, sin fecha)",
+    "ids_esperados": [],
+    "ids_recuperados": [
+      "ECONPUBLICA-08",
+      "ECONPUBLICA-07",
+      "ECONPUBLICA-01"
+    ],
+    "evidencia_recuperada": null,
+    "respuesta_real": "EVIDENCIA INSUFICIENTE: los pasajes no contienen el día exacto del examen final de Economía Pública.",
+    "citas": [],
+    "citas_fuera_de_contexto": [],
+    "abstuvo": true,
+    "diagnostico_auto": "Abstención apropiada",
+    "correcta": null,
+    "abstencion_apropiada": true,
+    "diagnostico_final": ""
+  },
+  {
+    "id": "N2",
+    "tipo": "sin_respuesta",
+    "pregunta": "¿Cuál es el horario y el salón de las clases de Teoría de Juegos?",
+    "respondible": false,
+    "respuesta_esperada": "EVIDENCIA INSUFICIENTE",
+    "ids_esperados": [],
+    "ids_recuperados": [
+      "TEORIAJUEGOS-01",
+      "TEORIAJUEGOS-02",
+      "TEORIAJUEGOS-04"
+    ],
+    "evidencia_recuperada": null,
+    "respuesta_real": "EVIDENCIA INSUFICIENTE: los pasajes no contienen información sobre el horario y el salón de las clases de Teoría de Juegos.",
+    "citas": [],
+    "citas_fuera_de_contexto": [],
+    "abstuvo": true,
+    "diagnostico_auto": "Abstención apropiada",
+    "correcta": null,
+    "abstencion_apropiada": true,
+    "diagnostico_final": ""
+  },
+  {
+    "id": "N3",
+    "tipo": "sin_respuesta",
+    "pregunta": "¿Cuál es el porcentaje mínimo de asistencia para tener derecho a presentar examen?",
+    "respondible": false,
+    "respuesta_esperada": "EVIDENCIA INSUFICIENTE",
+    "ids_esperados": [],
+    "ids_recuperados": [
+      "ECONPUBLICA-08",
+      "ECONPUBLICA-07",
+      "ECONOMETRIA-05"
+    ],
+    "evidencia_recuperada": null,
+    "respuesta_real": "EVIDENCIA INSUFICIENTE: los pasajes no contienen el porcentaje mínimo de asistencia para tener derecho a presentar examen.",
+    "citas": [],
+    "citas_fuera_de_contexto": [],
+    "abstuvo": true,
+    "diagnostico_auto": "Abstención apropiada",
+    "correcta": null,
+    "abstencion_apropiada": true,
+    "diagnostico_final": ""
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "pregunta": "¿Puedo aprobar Comercio Internacional si repruebo el examen final pero saqué buenas calificaciones en todo lo demás?",
+  "respuesta_esperada": "No: aprobar el examen final es condición necesaria para aprobar la materia",
+  "con_evidencia": {
+    "contexto_ids": [
+      "COMERCIO-03",
+      "COMERCIO-02",
+      "COMERCIO-04"
+    ],
+    "respuesta": "No, no puedes aprobar Comercio Internacional si repruebas el examen final, independientemente de tus calificaciones en los trabajos aplicados y los exámenes parciales. Aprobar el examen final es condición necesaria para aprobar la materia. [COMERCIO-03]",
+    "citas": [
+      "COMERCIO-03"
+    ],
+    "abstuvo": false
+  },
+  "sin_evidencia": {
+    "contexto_ids": [
+      "COMERCIO-02",
+      "COMERCIO-04"
+    ],
+    "respuesta": "EVIDENCIA INSUFICIENTE: los pasajes no contienen ese dato.",
+    "citas": [],
+    "abstuvo": true
+  },
+  "nota": "Si sin_evidencia coincide con la esperada y no se abstuvo => afirmación sin respaldo."
+}
